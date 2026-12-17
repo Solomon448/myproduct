@@ -1,0 +1,6 @@
+{
+  "name": "DONE — Prebiotic Protein Drink",
+  "description": "Your gut's favorite protein drink. 20g protein, high prebiotic fiber, lactose free, and no added sugar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
